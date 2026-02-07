@@ -1,0 +1,9 @@
+{
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "editor.fontFamily": "PlemolJP35, Menlo, Monaco, 'Courier New', monospace",
+    "workbench.colorTheme": "Default Dark+",
+    "chat.viewSessions.orientation": "stacked",
+    "github.copilot.nextEditSuggestions.enabled": false,
+    "editor.tabSize": 2
+}
