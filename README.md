@@ -66,3 +66,11 @@
   * `rbenv init`
 * nvm
 * gh
+
+### GitHub CLIセットアップ
+
+```bash
+gh auth login
+# SSHでログインし、キーを生成する
+# ブラウザからログインする
+```
