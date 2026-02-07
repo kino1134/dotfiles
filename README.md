@@ -65,3 +65,4 @@
 * rbenv
   * `rbenv init`
 * nvm
+* gh
